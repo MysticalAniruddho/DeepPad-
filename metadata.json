@@ -1,0 +1,7 @@
+{
+  "name": "Copy of DeePPad",
+  "description": "A high-performance, minimalist notepad with a mathematically secure private vault and Gemini-powered smart features.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
